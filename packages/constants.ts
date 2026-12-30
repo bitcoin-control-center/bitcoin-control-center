@@ -4,7 +4,7 @@ export const CLAIM_LIMIT_DEFAULT = 10
 export const MAX_BALANCE_CHECK_RATE_LIMIT_DEFAULT = 110
 export const PROVE_USER_WELCOME_CREDITS = 5
 
-const HELP_CENTER_URL = 'https://help.hoseki.app/bitcoin-control-center'
+const HELP_CENTER_URL = 'https://help.bitcoincontrolcenter.com/bitcoin-control-center'
 export const HELP_LINKS = {
   HOME: HELP_CENTER_URL,
   EXPORT_MULTISIG: `${HELP_CENTER_URL}/wallet-guides/export-multisig`,
