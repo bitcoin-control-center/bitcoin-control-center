@@ -7,10 +7,8 @@ import { fileURLToPath } from 'node:url'
 // Each skip is tracked in https://github.com/hoseki-inc/bitcoin-control-center/issues/383,
 // with why it's safe for now and what clears it.
 // Bare GHSA keys apply across projects. Prefix a key with the project to limit its scope.
-const skipped = new Map([
-  ['GHSA-g3hv-75wg-m249', 'minimatch, until our dependencies move to minimatch 11'],
-  ['GHSA-c859-jr93-m5j4', 'minimatch, until our dependencies move to minimatch 11'],
-])
+/** @type {Map<string, string>} */
+const skipped = new Map()
 
 const blockingSeverities = new Set(['moderate', 'high', 'critical'])
 const root = fileURLToPath(new URL('../..', import.meta.url))

@@ -17,6 +17,10 @@
     "typescript": "npm:@typescript/typescript6@6.0.2"
   },
   "overrides": {
+    "@isaacs/nonrecursive-glob-match": "1.1.13",
+    "@typescript-eslint/typescript-estree": {
+      "minimatch": "11.0.25"
+    },
     "fast-xml-parser": "^5.12.1"
   }
 }
