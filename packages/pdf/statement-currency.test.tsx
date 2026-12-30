@@ -199,6 +199,13 @@ describe('statement PDF wording', () => {
     expect(markup).not.toMatch(/hoseki verified|validated|verification process|proprietary/i)
   })
 
+  it('lists the Control Center contact details in the footer', () => {
+    const markup = render(sampleCustomStatement)
+    expect(markup).toContain('please contact support@bitcoincontrolcenter.com.')
+    expect(markup).toContain('>support@bitcoincontrolcenter.com<')
+    expect(markup).toContain('www.bitcoincontrolcenter.com')
+  })
+
   it('shows when each wallet proved ownership, in the statement time zone', () => {
     expect(render(sampleCustomStatement).match(/Ownership proven [^<]+/g)).toEqual([
       'Ownership proven Dec 18, 2023',

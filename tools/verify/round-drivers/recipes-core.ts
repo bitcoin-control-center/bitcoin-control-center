@@ -175,7 +175,7 @@ export const CORE_RECIPES = {
       const href = await a.L('Help').getAttribute('href')
       assert.ok(href !== null)
       const parsed = new URL(href)
-      assert.equal(`${parsed.origin}${parsed.pathname}`, 'https://help.hoseki.app/bitcoin-control-center')
+      assert.equal(`${parsed.origin}${parsed.pathname}`, 'https://help.bitcoincontrolcenter.com/bitcoin-control-center')
       assert.equal(parsed.searchParams.get('screen'), pathName.split('/')[0])
       assert.equal(parsed.searchParams.get('utm_content'), 'web')
       await a.att(a.L('Help'), 'target', '_blank')

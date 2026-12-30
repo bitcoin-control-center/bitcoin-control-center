@@ -57,5 +57,7 @@ it('links the import step to the Control Center export guide', () => {
     </MemoryRouter>,
   )
 
-  expect(html).toContain('href="https://help.hoseki.app/bitcoin-control-center/wallet-guides/export-multisig"')
+  expect(html).toContain(
+    'href="https://help.bitcoincontrolcenter.com/bitcoin-control-center/wallet-guides/export-multisig"',
+  )
 })
