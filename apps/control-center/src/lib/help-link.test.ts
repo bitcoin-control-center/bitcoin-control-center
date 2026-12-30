@@ -8,7 +8,7 @@ function tags(url: string): Record<string, string> {
 it('tags a desktop click with the OS family, version, and screen', () => {
   const url = helpLink({ platform: 'desktop', os: 'MacIntel', version: '1.1.0', pathname: '/portfolio' })
 
-  expect(url.startsWith('https://help.hoseki.app/bitcoin-control-center?')).toBe(true)
+  expect(url.startsWith('https://help.bitcoincontrolcenter.com/bitcoin-control-center?')).toBe(true)
   expect(tags(url)).toEqual({
     utm_source: 'bitcoin-control-center',
     utm_medium: 'app',

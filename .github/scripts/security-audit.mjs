@@ -10,10 +10,6 @@ import { fileURLToPath } from 'node:url'
 const skipped = new Map([
   ['GHSA-g3hv-75wg-m249', 'minimatch, until our dependencies move to minimatch 11'],
   ['GHSA-c859-jr93-m5j4', 'minimatch, until our dependencies move to minimatch 11'],
-  [
-    'desktop:GHSA-c6wh-w8c3-cv3g',
-    "glob, desktop packaging only. Builder streams files into asar and unused Squirrel cleanup passes no glob ignore. Sentinel bundles patched glob 14.0.6. Remove when desktop's lock clears it.",
-  ],
 ])
 
 const blockingSeverities = new Set(['moderate', 'high', 'critical'])
