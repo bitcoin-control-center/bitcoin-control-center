@@ -16,7 +16,7 @@ Proves: `help-platform`, `help-screen`, `help-not-on-404`
 
 Preconditions: a launched run. Read the link's `href`; never click it.
 
-- **Home**: on `/home`, link `Help` points to `https://help.hoseki.app/bitcoin-control-center` with `utm_content=web` and `screen=home`, opens in a new tab (`target="_blank"`) and has `rel="noreferrer"`.
+- **Home**: on `/home`, link `Help` points to `https://help.bitcoincontrolcenter.com/bitcoin-control-center` with `utm_content=web` and `screen=home`, opens in a new tab (`target="_blank"`) and has `rel="noreferrer"`.
 - **Each area**: on `/accounts`, `/portfolio`, `/statements`, `/settings` and `/multisig/create`, `screen` is `accounts`, `portfolio`, `statements`, `settings` and `multisig`. `utm_content` stays `web`.
 - **No header**: on `/no-such-page`, `Page not found` shows with no header and no Help link.
 - **Stored proof**: save each page's `utm_content` and `screen` into `stored.json`.
