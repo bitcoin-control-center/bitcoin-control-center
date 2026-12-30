@@ -23,6 +23,7 @@ import { formatDateRange } from '../ui/utils/date-and-time'
  * This value determines how many table rows can fit on a single page.
  */
 const MAX_ROWS_PER_PAGE = 8
+const SUPPORT_EMAIL = 'support@bitcoincontrolcenter.com'
 const PUBLIC_MEMPOOL_URL = 'https://mempool.space'
 const MONO_GLYPH_WIDTH_EM = 0.6
 /** Space reserved between amounts in neighbouring columns. */
@@ -632,7 +633,7 @@ export function getStatementDocumentTemplates(
       marginLeft: tokens.spacing.md,
     },
     rightColumnContent: {
-      width: 82,
+      width: 140,
       display: 'flex',
       alignItems: 'flex-start',
     },
@@ -1081,8 +1082,8 @@ export function getStatementDocumentTemplates(
     <View style={footerStyles.rightColumnContent}>
       <Text style={footerStyles.instructionsTitle}>Contact</Text>
       <View style={footerStyles.linksContainer}>
-        <Text style={footerStyles.footerText}>support@hoseki.app</Text>
-        <Text style={footerStyles.link}>www.hoseki.app</Text>
+        <Text style={footerStyles.footerText}>{SUPPORT_EMAIL}</Text>
+        <Text style={footerStyles.link}>www.bitcoincontrolcenter.com</Text>
       </View>
       {qrCodeSrc && <Image src={qrCodeSrc} style={footerStyles.qrCode} />}
     </View>
@@ -1136,7 +1137,7 @@ export function getStatementDocumentTemplates(
                   .
                   {provider === 'mempool' &&
                     ' The saved historical price may be from before or after the valuation day.'}{' '}
-                  For questions or discrepancies, please contact support@hoseki.app.
+                  For questions or discrepancies, please contact {SUPPORT_EMAIL}.
                 </Text>
               </View>
             </View>
