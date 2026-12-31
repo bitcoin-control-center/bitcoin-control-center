@@ -94,7 +94,7 @@ importers:
         version: 2.3.4
       '@chakra-ui/react':
         specifier: 2.8.2
-        version: 2.8.2(@emotion/react@11.14.0(@types/react@18.3.31)(react@19.3.1))(@emotion/styled@11.14.1(@emotion/react@11.14.0(@types/react@18.3.31)(react@19.3.1))(@types/react@18.3.31)(react@19.3.1))(@types/react@18.3.31)(framer-motion@13.4.6(react-dom@19.3.1(react@19.3.1))(react@19.3.1))(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
+        version: 2.8.2(@emotion/react@11.14.0(@types/react@18.3.31)(react@19.3.1))(@emotion/styled@11.14.1(@emotion/react@11.14.0(@types/react@18.3.31)(react@19.3.1))(@types/react@18.3.31)(react@19.3.1))(@types/react@18.3.31)(framer-motion@15.0.3(react-dom@19.3.1(react@19.3.1))(react@19.3.1))(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
       '@date-fns/tz':
         specifier: 1.5.0
         version: 1.5.0
@@ -183,8 +183,8 @@ importers:
         specifier: 5.12.10
         version: 5.12.10
       framer-motion:
-        specifier: 13.4.6
-        version: 13.4.6(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
+        specifier: 15.0.3
+        version: 15.0.3(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
       lottie-react:
         specifier: 2.4.1
         version: 2.4.1(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
@@ -4437,15 +4437,18 @@ packages:
     resolution: {integrity: sha512-dKx12eRCVIzqCxFGplyFKJMPvLEWgmNtUrpTiJIR5u97zEhRG8ySrtboPHZXx7daLxQVrl643cTzbab2tkQjxg==}
     engines: {node: '>= 0.4'}
 
-  framer-motion@13.4.6:
-    resolution: {integrity: sha512-TwKWt2CC8rjhARzwV00TZIh04ipumSAqyKM/JZmS+urdncSHg6wTF/mfj/Fd6Oi2W01TZSWsiA3uxXDrXZtKyw==}
+  framer-motion@15.0.3:
+    resolution: {integrity: sha512-JTZdDOaGU8bSoBSuZfgd6ChDjS69q3ikNblzl0BCzYAT54thl14AO3/l8vzJDZljazP1/Kf7AviquG89TkpJVA==}
     peerDependencies:
       react: ^18.0.0 || ^19.0.0
       react-dom: ^18.0.0 || ^19.0.0
+      remix: ^3.1.0
     peerDependenciesMeta:
       react:
         optional: true
       react-dom:
+        optional: true
+      remix:
         optional: true
 
   framesync@6.1.2:
@@ -5406,11 +5409,11 @@ packages:
   minimist@1.2.8:
     resolution: {integrity: sha512-2yyAR8qBkN3YuheJanUpWC5U3bb5osDywNB8RzDVlDwDHbocAJveqqj1u8+SVD7jkWT4yvsHCpWqqWqAxb0zCA==}
 
-  motion-dom@13.4.5:
-    resolution: {integrity: sha512-p63p2Doq+US/O5wADauIPUVx0/eONHMLPzsudBM9XMWRuBQLXogdxH0vwIA8WYQZw864pyzoV723xoDqakwWTg==}
+  motion-dom@15.0.3:
+    resolution: {integrity: sha512-eqM+FHP/Xs49ZkeDbb6FTUeq/XETWiUgKESk5eMRhPYU2F0rg9plGEjMDw9q6+5GNSHjtl8VeOVJdCfHF5qsRQ==}
 
-  motion-utils@13.3.0:
-    resolution: {integrity: sha512-sgSschQp7EseHInIlR7hBbMuvet3RA0bs28KPZAXJcGKGdxHGvh1ogpYDilY3bOMtl73EqPNmp75sAKHYPU5sg==}
+  motion-utils@15.0.0:
+    resolution: {integrity: sha512-n1UOgSR8ec3XouH9/QG9JCPYgnzzETEAYtbb1CzMHgm2n2hz+udAY30PzyecDOsSBd8Mh7ZdOq3VwyqQieAnFg==}
 
   ms@2.1.2:
     resolution: {integrity: sha512-sGkPx+VjMtmA6MX27oA4FBFELFCZZ4S4XqeGOXCv68tT+jb3vk/RyaKWP0PTKyWtmLSM0b+adUTEvbs1PEaH2w==}
@@ -7233,7 +7236,7 @@ snapshots:
 
   '@bufbuild/protobuf@2.16.0': {}
 
-  '@chakra-ui/accordion@2.3.1(@chakra-ui/system@2.6.2(@emotion/react@11.14.0(@types/react@18.3.31)(react@19.3.1))(@emotion/styled@11.14.1(@emotion/react@11.14.0(@types/react@18.3.31)(react@19.3.1))(@types/react@18.3.31)(react@19.3.1))(react@19.3.1))(framer-motion@13.4.6(react-dom@19.3.1(react@19.3.1))(react@19.3.1))(react@19.3.1)':
+  '@chakra-ui/accordion@2.3.1(@chakra-ui/system@2.6.2(@emotion/react@11.14.0(@types/react@18.3.31)(react@19.3.1))(@emotion/styled@11.14.1(@emotion/react@11.14.0(@types/react@18.3.31)(react@19.3.1))(@types/react@18.3.31)(react@19.3.1))(react@19.3.1))(framer-motion@15.0.3(react-dom@19.3.1(react@19.3.1))(react@19.3.1))(react@19.3.1)':
     dependencies:
       '@chakra-ui/descendant': 3.1.0(react@19.3.1)
       '@chakra-ui/icon': 3.2.0(@chakra-ui/system@2.6.2(@emotion/react@11.14.0(@types/react@18.3.31)(react@19.3.1))(@emotion/styled@11.14.1(@emotion/react@11.14.0(@types/react@18.3.31)(react@19.3.1))(@types/react@18.3.31)(react@19.3.1))(react@19.3.1))(react@19.3.1)
@@ -7242,8 +7245,8 @@ snapshots:
       '@chakra-ui/react-use-merge-refs': 2.1.0(react@19.3.1)
       '@chakra-ui/shared-utils': 2.0.5
       '@chakra-ui/system': 2.6.2(@emotion/react@11.14.0(@types/react@18.3.31)(react@19.3.1))(@emotion/styled@11.14.1(@emotion/react@11.14.0(@types/react@18.3.31)(react@19.3.1))(@types/react@18.3.31)(react@19.3.1))(react@19.3.1)
-      '@chakra-ui/transition': 2.1.0(framer-motion@13.4.6(react-dom@19.3.1(react@19.3.1))(react@19.3.1))(react@19.3.1)
-      framer-motion: 13.4.6(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
+      '@chakra-ui/transition': 2.1.0(framer-motion@15.0.3(react-dom@19.3.1(react@19.3.1))(react@19.3.1))(react@19.3.1)
+      framer-motion: 15.0.3(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
       react: 19.3.1
 
   '@chakra-ui/alert@2.2.2(@chakra-ui/system@2.6.2(@emotion/react@11.14.0(@types/react@18.3.31)(react@19.3.1))(@emotion/styled@11.14.1(@emotion/react@11.14.0(@types/react@18.3.31)(react@19.3.1))(@types/react@18.3.31)(react@19.3.1))(react@19.3.1))(react@19.3.1)':
@@ -7443,7 +7446,7 @@ snapshots:
       '@chakra-ui/system': 2.6.2(@emotion/react@11.14.0(@types/react@18.3.31)(react@19.3.1))(@emotion/styled@11.14.1(@emotion/react@11.14.0(@types/react@18.3.31)(react@19.3.1))(@types/react@18.3.31)(react@19.3.1))(react@19.3.1)
       react: 19.3.1
 
-  '@chakra-ui/menu@2.2.1(@chakra-ui/system@2.6.2(@emotion/react@11.14.0(@types/react@18.3.31)(react@19.3.1))(@emotion/styled@11.14.1(@emotion/react@11.14.0(@types/react@18.3.31)(react@19.3.1))(@types/react@18.3.31)(react@19.3.1))(react@19.3.1))(framer-motion@13.4.6(react-dom@19.3.1(react@19.3.1))(react@19.3.1))(react@19.3.1)':
+  '@chakra-ui/menu@2.2.1(@chakra-ui/system@2.6.2(@emotion/react@11.14.0(@types/react@18.3.31)(react@19.3.1))(@emotion/styled@11.14.1(@emotion/react@11.14.0(@types/react@18.3.31)(react@19.3.1))(@types/react@18.3.31)(react@19.3.1))(react@19.3.1))(framer-motion@15.0.3(react-dom@19.3.1(react@19.3.1))(react@19.3.1))(react@19.3.1)':
     dependencies:
       '@chakra-ui/clickable': 2.1.0(react@19.3.1)
       '@chakra-ui/descendant': 3.1.0(react@19.3.1)
@@ -7460,11 +7463,11 @@ snapshots:
       '@chakra-ui/react-use-update-effect': 2.1.0(react@19.3.1)
       '@chakra-ui/shared-utils': 2.0.5
       '@chakra-ui/system': 2.6.2(@emotion/react@11.14.0(@types/react@18.3.31)(react@19.3.1))(@emotion/styled@11.14.1(@emotion/react@11.14.0(@types/react@18.3.31)(react@19.3.1))(@types/react@18.3.31)(react@19.3.1))(react@19.3.1)
-      '@chakra-ui/transition': 2.1.0(framer-motion@13.4.6(react-dom@19.3.1(react@19.3.1))(react@19.3.1))(react@19.3.1)
-      framer-motion: 13.4.6(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
+      '@chakra-ui/transition': 2.1.0(framer-motion@15.0.3(react-dom@19.3.1(react@19.3.1))(react@19.3.1))(react@19.3.1)
+      framer-motion: 15.0.3(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
       react: 19.3.1
 
-  '@chakra-ui/modal@2.3.1(@chakra-ui/system@2.6.2(@emotion/react@11.14.0(@types/react@18.3.31)(react@19.3.1))(@emotion/styled@11.14.1(@emotion/react@11.14.0(@types/react@18.3.31)(react@19.3.1))(@types/react@18.3.31)(react@19.3.1))(react@19.3.1))(@types/react@18.3.31)(framer-motion@13.4.6(react-dom@19.3.1(react@19.3.1))(react@19.3.1))(react-dom@19.3.1(react@19.3.1))(react@19.3.1)':
+  '@chakra-ui/modal@2.3.1(@chakra-ui/system@2.6.2(@emotion/react@11.14.0(@types/react@18.3.31)(react@19.3.1))(@emotion/styled@11.14.1(@emotion/react@11.14.0(@types/react@18.3.31)(react@19.3.1))(@types/react@18.3.31)(react@19.3.1))(react@19.3.1))(@types/react@18.3.31)(framer-motion@15.0.3(react-dom@19.3.1(react@19.3.1))(react@19.3.1))(react-dom@19.3.1(react@19.3.1))(react@19.3.1)':
     dependencies:
       '@chakra-ui/close-button': 2.1.1(@chakra-ui/system@2.6.2(@emotion/react@11.14.0(@types/react@18.3.31)(react@19.3.1))(@emotion/styled@11.14.1(@emotion/react@11.14.0(@types/react@18.3.31)(react@19.3.1))(@types/react@18.3.31)(react@19.3.1))(react@19.3.1))(react@19.3.1)
       '@chakra-ui/focus-lock': 2.1.0(@types/react@18.3.31)(react@19.3.1)
@@ -7474,9 +7477,9 @@ snapshots:
       '@chakra-ui/react-use-merge-refs': 2.1.0(react@19.3.1)
       '@chakra-ui/shared-utils': 2.0.5
       '@chakra-ui/system': 2.6.2(@emotion/react@11.14.0(@types/react@18.3.31)(react@19.3.1))(@emotion/styled@11.14.1(@emotion/react@11.14.0(@types/react@18.3.31)(react@19.3.1))(@types/react@18.3.31)(react@19.3.1))(react@19.3.1)
-      '@chakra-ui/transition': 2.1.0(framer-motion@13.4.6(react-dom@19.3.1(react@19.3.1))(react@19.3.1))(react@19.3.1)
+      '@chakra-ui/transition': 2.1.0(framer-motion@15.0.3(react-dom@19.3.1(react@19.3.1))(react@19.3.1))(react@19.3.1)
       aria-hidden: 1.2.6
-      framer-motion: 13.4.6(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
+      framer-motion: 15.0.3(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
       react: 19.3.1
       react-dom: 19.3.1(react@19.3.1)
       react-remove-scroll: 2.7.2(@types/react@18.3.31)(react@19.3.1)
@@ -7515,7 +7518,7 @@ snapshots:
       '@chakra-ui/system': 2.6.2(@emotion/react@11.14.0(@types/react@18.3.31)(react@19.3.1))(@emotion/styled@11.14.1(@emotion/react@11.14.0(@types/react@18.3.31)(react@19.3.1))(@types/react@18.3.31)(react@19.3.1))(react@19.3.1)
       react: 19.3.1
 
-  '@chakra-ui/popover@2.2.1(@chakra-ui/system@2.6.2(@emotion/react@11.14.0(@types/react@18.3.31)(react@19.3.1))(@emotion/styled@11.14.1(@emotion/react@11.14.0(@types/react@18.3.31)(react@19.3.1))(@types/react@18.3.31)(react@19.3.1))(react@19.3.1))(framer-motion@13.4.6(react-dom@19.3.1(react@19.3.1))(react@19.3.1))(react@19.3.1)':
+  '@chakra-ui/popover@2.2.1(@chakra-ui/system@2.6.2(@emotion/react@11.14.0(@types/react@18.3.31)(react@19.3.1))(@emotion/styled@11.14.1(@emotion/react@11.14.0(@types/react@18.3.31)(react@19.3.1))(@types/react@18.3.31)(react@19.3.1))(react@19.3.1))(framer-motion@15.0.3(react-dom@19.3.1(react@19.3.1))(react@19.3.1))(react@19.3.1)':
     dependencies:
       '@chakra-ui/close-button': 2.1.1(@chakra-ui/system@2.6.2(@emotion/react@11.14.0(@types/react@18.3.31)(react@19.3.1))(@emotion/styled@11.14.1(@emotion/react@11.14.0(@types/react@18.3.31)(react@19.3.1))(@types/react@18.3.31)(react@19.3.1))(react@19.3.1))(react@19.3.1)
       '@chakra-ui/lazy-utils': 2.0.5
@@ -7529,7 +7532,7 @@ snapshots:
       '@chakra-ui/react-use-merge-refs': 2.1.0(react@19.3.1)
       '@chakra-ui/shared-utils': 2.0.5
       '@chakra-ui/system': 2.6.2(@emotion/react@11.14.0(@types/react@18.3.31)(react@19.3.1))(@emotion/styled@11.14.1(@emotion/react@11.14.0(@types/react@18.3.31)(react@19.3.1))(@types/react@18.3.31)(react@19.3.1))(react@19.3.1)
-      framer-motion: 13.4.6(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
+      framer-motion: 15.0.3(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
       react: 19.3.1
 
   '@chakra-ui/popper@3.1.0(react@19.3.1)':
@@ -7682,9 +7685,9 @@ snapshots:
       '@chakra-ui/utils': 2.0.15
       react: 19.3.1
 
-  '@chakra-ui/react@2.8.2(@emotion/react@11.14.0(@types/react@18.3.31)(react@19.3.1))(@emotion/styled@11.14.1(@emotion/react@11.14.0(@types/react@18.3.31)(react@19.3.1))(@types/react@18.3.31)(react@19.3.1))(@types/react@18.3.31)(framer-motion@13.4.6(react-dom@19.3.1(react@19.3.1))(react@19.3.1))(react-dom@19.3.1(react@19.3.1))(react@19.3.1)':
+  '@chakra-ui/react@2.8.2(@emotion/react@11.14.0(@types/react@18.3.31)(react@19.3.1))(@emotion/styled@11.14.1(@emotion/react@11.14.0(@types/react@18.3.31)(react@19.3.1))(@types/react@18.3.31)(react@19.3.1))(@types/react@18.3.31)(framer-motion@15.0.3(react-dom@19.3.1(react@19.3.1))(react@19.3.1))(react-dom@19.3.1(react@19.3.1))(react@19.3.1)':
     dependencies:
-      '@chakra-ui/accordion': 2.3.1(@chakra-ui/system@2.6.2(@emotion/react@11.14.0(@types/react@18.3.31)(react@19.3.1))(@emotion/styled@11.14.1(@emotion/react@11.14.0(@types/react@18.3.31)(react@19.3.1))(@types/react@18.3.31)(react@19.3.1))(react@19.3.1))(framer-motion@13.4.6(react-dom@19.3.1(react@19.3.1))(react@19.3.1))(react@19.3.1)
+      '@chakra-ui/accordion': 2.3.1(@chakra-ui/system@2.6.2(@emotion/react@11.14.0(@types/react@18.3.31)(react@19.3.1))(@emotion/styled@11.14.1(@emotion/react@11.14.0(@types/react@18.3.31)(react@19.3.1))(@types/react@18.3.31)(react@19.3.1))(react@19.3.1))(framer-motion@15.0.3(react-dom@19.3.1(react@19.3.1))(react@19.3.1))(react@19.3.1)
       '@chakra-ui/alert': 2.2.2(@chakra-ui/system@2.6.2(@emotion/react@11.14.0(@types/react@18.3.31)(react@19.3.1))(@emotion/styled@11.14.1(@emotion/react@11.14.0(@types/react@18.3.31)(react@19.3.1))(@types/react@18.3.31)(react@19.3.1))(react@19.3.1))(react@19.3.1)
       '@chakra-ui/avatar': 2.3.0(@chakra-ui/system@2.6.2(@emotion/react@11.14.0(@types/react@18.3.31)(react@19.3.1))(@emotion/styled@11.14.1(@emotion/react@11.14.0(@types/react@18.3.31)(react@19.3.1))(@types/react@18.3.31)(react@19.3.1))(react@19.3.1))(react@19.3.1)
       '@chakra-ui/breadcrumb': 2.2.0(@chakra-ui/system@2.6.2(@emotion/react@11.14.0(@types/react@18.3.31)(react@19.3.1))(@emotion/styled@11.14.1(@emotion/react@11.14.0(@types/react@18.3.31)(react@19.3.1))(@types/react@18.3.31)(react@19.3.1))(react@19.3.1))(react@19.3.1)
@@ -7705,11 +7708,11 @@ snapshots:
       '@chakra-ui/layout': 2.3.1(@chakra-ui/system@2.6.2(@emotion/react@11.14.0(@types/react@18.3.31)(react@19.3.1))(@emotion/styled@11.14.1(@emotion/react@11.14.0(@types/react@18.3.31)(react@19.3.1))(@types/react@18.3.31)(react@19.3.1))(react@19.3.1))(react@19.3.1)
       '@chakra-ui/live-region': 2.1.0(react@19.3.1)
       '@chakra-ui/media-query': 3.3.0(@chakra-ui/system@2.6.2(@emotion/react@11.14.0(@types/react@18.3.31)(react@19.3.1))(@emotion/styled@11.14.1(@emotion/react@11.14.0(@types/react@18.3.31)(react@19.3.1))(@types/react@18.3.31)(react@19.3.1))(react@19.3.1))(react@19.3.1)
-      '@chakra-ui/menu': 2.2.1(@chakra-ui/system@2.6.2(@emotion/react@11.14.0(@types/react@18.3.31)(react@19.3.1))(@emotion/styled@11.14.1(@emotion/react@11.14.0(@types/react@18.3.31)(react@19.3.1))(@types/react@18.3.31)(react@19.3.1))(react@19.3.1))(framer-motion@13.4.6(react-dom@19.3.1(react@19.3.1))(react@19.3.1))(react@19.3.1)
-      '@chakra-ui/modal': 2.3.1(@chakra-ui/system@2.6.2(@emotion/react@11.14.0(@types/react@18.3.31)(react@19.3.1))(@emotion/styled@11.14.1(@emotion/react@11.14.0(@types/react@18.3.31)(react@19.3.1))(@types/react@18.3.31)(react@19.3.1))(react@19.3.1))(@types/react@18.3.31)(framer-motion@13.4.6(react-dom@19.3.1(react@19.3.1))(react@19.3.1))(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
+      '@chakra-ui/menu': 2.2.1(@chakra-ui/system@2.6.2(@emotion/react@11.14.0(@types/react@18.3.31)(react@19.3.1))(@emotion/styled@11.14.1(@emotion/react@11.14.0(@types/react@18.3.31)(react@19.3.1))(@types/react@18.3.31)(react@19.3.1))(react@19.3.1))(framer-motion@15.0.3(react-dom@19.3.1(react@19.3.1))(react@19.3.1))(react@19.3.1)
+      '@chakra-ui/modal': 2.3.1(@chakra-ui/system@2.6.2(@emotion/react@11.14.0(@types/react@18.3.31)(react@19.3.1))(@emotion/styled@11.14.1(@emotion/react@11.14.0(@types/react@18.3.31)(react@19.3.1))(@types/react@18.3.31)(react@19.3.1))(react@19.3.1))(@types/react@18.3.31)(framer-motion@15.0.3(react-dom@19.3.1(react@19.3.1))(react@19.3.1))(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
       '@chakra-ui/number-input': 2.1.2(@chakra-ui/system@2.6.2(@emotion/react@11.14.0(@types/react@18.3.31)(react@19.3.1))(@emotion/styled@11.14.1(@emotion/react@11.14.0(@types/react@18.3.31)(react@19.3.1))(@types/react@18.3.31)(react@19.3.1))(react@19.3.1))(react@19.3.1)
       '@chakra-ui/pin-input': 2.1.0(@chakra-ui/system@2.6.2(@emotion/react@11.14.0(@types/react@18.3.31)(react@19.3.1))(@emotion/styled@11.14.1(@emotion/react@11.14.0(@types/react@18.3.31)(react@19.3.1))(@types/react@18.3.31)(react@19.3.1))(react@19.3.1))(react@19.3.1)
-      '@chakra-ui/popover': 2.2.1(@chakra-ui/system@2.6.2(@emotion/react@11.14.0(@types/react@18.3.31)(react@19.3.1))(@emotion/styled@11.14.1(@emotion/react@11.14.0(@types/react@18.3.31)(react@19.3.1))(@types/react@18.3.31)(react@19.3.1))(react@19.3.1))(framer-motion@13.4.6(react-dom@19.3.1(react@19.3.1))(react@19.3.1))(react@19.3.1)
+      '@chakra-ui/popover': 2.2.1(@chakra-ui/system@2.6.2(@emotion/react@11.14.0(@types/react@18.3.31)(react@19.3.1))(@emotion/styled@11.14.1(@emotion/react@11.14.0(@types/react@18.3.31)(react@19.3.1))(@types/react@18.3.31)(react@19.3.1))(react@19.3.1))(framer-motion@15.0.3(react-dom@19.3.1(react@19.3.1))(react@19.3.1))(react@19.3.1)
       '@chakra-ui/popper': 3.1.0(react@19.3.1)
       '@chakra-ui/portal': 2.1.0(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
       '@chakra-ui/progress': 2.2.0(@chakra-ui/system@2.6.2(@emotion/react@11.14.0(@types/react@18.3.31)(react@19.3.1))(@emotion/styled@11.14.1(@emotion/react@11.14.0(@types/react@18.3.31)(react@19.3.1))(@types/react@18.3.31)(react@19.3.1))(react@19.3.1))(react@19.3.1)
@@ -7724,7 +7727,7 @@ snapshots:
       '@chakra-ui/stat': 2.1.1(@chakra-ui/system@2.6.2(@emotion/react@11.14.0(@types/react@18.3.31)(react@19.3.1))(@emotion/styled@11.14.1(@emotion/react@11.14.0(@types/react@18.3.31)(react@19.3.1))(@types/react@18.3.31)(react@19.3.1))(react@19.3.1))(react@19.3.1)
       '@chakra-ui/stepper': 2.3.1(@chakra-ui/system@2.6.2(@emotion/react@11.14.0(@types/react@18.3.31)(react@19.3.1))(@emotion/styled@11.14.1(@emotion/react@11.14.0(@types/react@18.3.31)(react@19.3.1))(@types/react@18.3.31)(react@19.3.1))(react@19.3.1))(react@19.3.1)
       '@chakra-ui/styled-system': 2.9.2
-      '@chakra-ui/switch': 2.1.2(@chakra-ui/system@2.6.2(@emotion/react@11.14.0(@types/react@18.3.31)(react@19.3.1))(@emotion/styled@11.14.1(@emotion/react@11.14.0(@types/react@18.3.31)(react@19.3.1))(@types/react@18.3.31)(react@19.3.1))(react@19.3.1))(framer-motion@13.4.6(react-dom@19.3.1(react@19.3.1))(react@19.3.1))(react@19.3.1)
+      '@chakra-ui/switch': 2.1.2(@chakra-ui/system@2.6.2(@emotion/react@11.14.0(@types/react@18.3.31)(react@19.3.1))(@emotion/styled@11.14.1(@emotion/react@11.14.0(@types/react@18.3.31)(react@19.3.1))(@types/react@18.3.31)(react@19.3.1))(react@19.3.1))(framer-motion@15.0.3(react-dom@19.3.1(react@19.3.1))(react@19.3.1))(react@19.3.1)
       '@chakra-ui/system': 2.6.2(@emotion/react@11.14.0(@types/react@18.3.31)(react@19.3.1))(@emotion/styled@11.14.1(@emotion/react@11.14.0(@types/react@18.3.31)(react@19.3.1))(@types/react@18.3.31)(react@19.3.1))(react@19.3.1)
       '@chakra-ui/table': 2.1.0(@chakra-ui/system@2.6.2(@emotion/react@11.14.0(@types/react@18.3.31)(react@19.3.1))(@emotion/styled@11.14.1(@emotion/react@11.14.0(@types/react@18.3.31)(react@19.3.1))(@types/react@18.3.31)(react@19.3.1))(react@19.3.1))(react@19.3.1)
       '@chakra-ui/tabs': 3.0.0(@chakra-ui/system@2.6.2(@emotion/react@11.14.0(@types/react@18.3.31)(react@19.3.1))(@emotion/styled@11.14.1(@emotion/react@11.14.0(@types/react@18.3.31)(react@19.3.1))(@types/react@18.3.31)(react@19.3.1))(react@19.3.1))(react@19.3.1)
@@ -7732,14 +7735,14 @@ snapshots:
       '@chakra-ui/textarea': 2.1.2(@chakra-ui/system@2.6.2(@emotion/react@11.14.0(@types/react@18.3.31)(react@19.3.1))(@emotion/styled@11.14.1(@emotion/react@11.14.0(@types/react@18.3.31)(react@19.3.1))(@types/react@18.3.31)(react@19.3.1))(react@19.3.1))(react@19.3.1)
       '@chakra-ui/theme': 3.3.1(@chakra-ui/styled-system@2.9.2)
       '@chakra-ui/theme-utils': 2.0.21
-      '@chakra-ui/toast': 7.0.2(@chakra-ui/system@2.6.2(@emotion/react@11.14.0(@types/react@18.3.31)(react@19.3.1))(@emotion/styled@11.14.1(@emotion/react@11.14.0(@types/react@18.3.31)(react@19.3.1))(@types/react@18.3.31)(react@19.3.1))(react@19.3.1))(framer-motion@13.4.6(react-dom@19.3.1(react@19.3.1))(react@19.3.1))(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
-      '@chakra-ui/tooltip': 2.3.1(@chakra-ui/system@2.6.2(@emotion/react@11.14.0(@types/react@18.3.31)(react@19.3.1))(@emotion/styled@11.14.1(@emotion/react@11.14.0(@types/react@18.3.31)(react@19.3.1))(@types/react@18.3.31)(react@19.3.1))(react@19.3.1))(framer-motion@13.4.6(react-dom@19.3.1(react@19.3.1))(react@19.3.1))(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
-      '@chakra-ui/transition': 2.1.0(framer-motion@13.4.6(react-dom@19.3.1(react@19.3.1))(react@19.3.1))(react@19.3.1)
+      '@chakra-ui/toast': 7.0.2(@chakra-ui/system@2.6.2(@emotion/react@11.14.0(@types/react@18.3.31)(react@19.3.1))(@emotion/styled@11.14.1(@emotion/react@11.14.0(@types/react@18.3.31)(react@19.3.1))(@types/react@18.3.31)(react@19.3.1))(react@19.3.1))(framer-motion@15.0.3(react-dom@19.3.1(react@19.3.1))(react@19.3.1))(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
+      '@chakra-ui/tooltip': 2.3.1(@chakra-ui/system@2.6.2(@emotion/react@11.14.0(@types/react@18.3.31)(react@19.3.1))(@emotion/styled@11.14.1(@emotion/react@11.14.0(@types/react@18.3.31)(react@19.3.1))(@types/react@18.3.31)(react@19.3.1))(react@19.3.1))(framer-motion@15.0.3(react-dom@19.3.1(react@19.3.1))(react@19.3.1))(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
+      '@chakra-ui/transition': 2.1.0(framer-motion@15.0.3(react-dom@19.3.1(react@19.3.1))(react@19.3.1))(react@19.3.1)
       '@chakra-ui/utils': 2.0.15
       '@chakra-ui/visually-hidden': 2.2.0(@chakra-ui/system@2.6.2(@emotion/react@11.14.0(@types/react@18.3.31)(react@19.3.1))(@emotion/styled@11.14.1(@emotion/react@11.14.0(@types/react@18.3.31)(react@19.3.1))(@types/react@18.3.31)(react@19.3.1))(react@19.3.1))(react@19.3.1)
       '@emotion/react': 11.14.0(@types/react@18.3.31)(react@19.3.1)
       '@emotion/styled': 11.14.1(@emotion/react@11.14.0(@types/react@18.3.31)(react@19.3.1))(@types/react@18.3.31)(react@19.3.1)
-      framer-motion: 13.4.6(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
+      framer-motion: 15.0.3(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
       react: 19.3.1
       react-dom: 19.3.1(react@19.3.1)
     transitivePeerDependencies:
@@ -7810,12 +7813,12 @@ snapshots:
       csstype: 3.2.3
       lodash.mergewith: 4.6.2
 
-  '@chakra-ui/switch@2.1.2(@chakra-ui/system@2.6.2(@emotion/react@11.14.0(@types/react@18.3.31)(react@19.3.1))(@emotion/styled@11.14.1(@emotion/react@11.14.0(@types/react@18.3.31)(react@19.3.1))(@types/react@18.3.31)(react@19.3.1))(react@19.3.1))(framer-motion@13.4.6(react-dom@19.3.1(react@19.3.1))(react@19.3.1))(react@19.3.1)':
+  '@chakra-ui/switch@2.1.2(@chakra-ui/system@2.6.2(@emotion/react@11.14.0(@types/react@18.3.31)(react@19.3.1))(@emotion/styled@11.14.1(@emotion/react@11.14.0(@types/react@18.3.31)(react@19.3.1))(@types/react@18.3.31)(react@19.3.1))(react@19.3.1))(framer-motion@15.0.3(react-dom@19.3.1(react@19.3.1))(react@19.3.1))(react@19.3.1)':
     dependencies:
       '@chakra-ui/checkbox': 2.3.2(@chakra-ui/system@2.6.2(@emotion/react@11.14.0(@types/react@18.3.31)(react@19.3.1))(@emotion/styled@11.14.1(@emotion/react@11.14.0(@types/react@18.3.31)(react@19.3.1))(@types/react@18.3.31)(react@19.3.1))(react@19.3.1))(react@19.3.1)
       '@chakra-ui/shared-utils': 2.0.5
       '@chakra-ui/system': 2.6.2(@emotion/react@11.14.0(@types/react@18.3.31)(react@19.3.1))(@emotion/styled@11.14.1(@emotion/react@11.14.0(@types/react@18.3.31)(react@19.3.1))(@types/react@18.3.31)(react@19.3.1))(react@19.3.1)
-      framer-motion: 13.4.6(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
+      framer-motion: 15.0.3(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
       react: 19.3.1
 
   '@chakra-ui/system@2.6.2(@emotion/react@11.14.0(@types/react@18.3.31)(react@19.3.1))(@emotion/styled@11.14.1(@emotion/react@11.14.0(@types/react@18.3.31)(react@19.3.1))(@types/react@18.3.31)(react@19.3.1))(react@19.3.1)':
@@ -7887,7 +7890,7 @@ snapshots:
       '@chakra-ui/styled-system': 2.9.2
       '@chakra-ui/theme-tools': 2.1.2(@chakra-ui/styled-system@2.9.2)
 
-  '@chakra-ui/toast@7.0.2(@chakra-ui/system@2.6.2(@emotion/react@11.14.0(@types/react@18.3.31)(react@19.3.1))(@emotion/styled@11.14.1(@emotion/react@11.14.0(@types/react@18.3.31)(react@19.3.1))(@types/react@18.3.31)(react@19.3.1))(react@19.3.1))(framer-motion@13.4.6(react-dom@19.3.1(react@19.3.1))(react@19.3.1))(react-dom@19.3.1(react@19.3.1))(react@19.3.1)':
+  '@chakra-ui/toast@7.0.2(@chakra-ui/system@2.6.2(@emotion/react@11.14.0(@types/react@18.3.31)(react@19.3.1))(@emotion/styled@11.14.1(@emotion/react@11.14.0(@types/react@18.3.31)(react@19.3.1))(@types/react@18.3.31)(react@19.3.1))(react@19.3.1))(framer-motion@15.0.3(react-dom@19.3.1(react@19.3.1))(react@19.3.1))(react-dom@19.3.1(react@19.3.1))(react@19.3.1)':
     dependencies:
       '@chakra-ui/alert': 2.2.2(@chakra-ui/system@2.6.2(@emotion/react@11.14.0(@types/react@18.3.31)(react@19.3.1))(@emotion/styled@11.14.1(@emotion/react@11.14.0(@types/react@18.3.31)(react@19.3.1))(@types/react@18.3.31)(react@19.3.1))(react@19.3.1))(react@19.3.1)
       '@chakra-ui/close-button': 2.1.1(@chakra-ui/system@2.6.2(@emotion/react@11.14.0(@types/react@18.3.31)(react@19.3.1))(@emotion/styled@11.14.1(@emotion/react@11.14.0(@types/react@18.3.31)(react@19.3.1))(@types/react@18.3.31)(react@19.3.1))(react@19.3.1))(react@19.3.1)
@@ -7899,11 +7902,11 @@ snapshots:
       '@chakra-ui/styled-system': 2.9.2
       '@chakra-ui/system': 2.6.2(@emotion/react@11.14.0(@types/react@18.3.31)(react@19.3.1))(@emotion/styled@11.14.1(@emotion/react@11.14.0(@types/react@18.3.31)(react@19.3.1))(@types/react@18.3.31)(react@19.3.1))(react@19.3.1)
       '@chakra-ui/theme': 3.3.1(@chakra-ui/styled-system@2.9.2)
-      framer-motion: 13.4.6(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
+      framer-motion: 15.0.3(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
       react: 19.3.1
       react-dom: 19.3.1(react@19.3.1)
 
-  '@chakra-ui/tooltip@2.3.1(@chakra-ui/system@2.6.2(@emotion/react@11.14.0(@types/react@18.3.31)(react@19.3.1))(@emotion/styled@11.14.1(@emotion/react@11.14.0(@types/react@18.3.31)(react@19.3.1))(@types/react@18.3.31)(react@19.3.1))(react@19.3.1))(framer-motion@13.4.6(react-dom@19.3.1(react@19.3.1))(react@19.3.1))(react-dom@19.3.1(react@19.3.1))(react@19.3.1)':
+  '@chakra-ui/tooltip@2.3.1(@chakra-ui/system@2.6.2(@emotion/react@11.14.0(@types/react@18.3.31)(react@19.3.1))(@emotion/styled@11.14.1(@emotion/react@11.14.0(@types/react@18.3.31)(react@19.3.1))(@types/react@18.3.31)(react@19.3.1))(react@19.3.1))(framer-motion@15.0.3(react-dom@19.3.1(react@19.3.1))(react@19.3.1))(react-dom@19.3.1(react@19.3.1))(react@19.3.1)':
     dependencies:
       '@chakra-ui/dom-utils': 2.1.0
       '@chakra-ui/popper': 3.1.0(react@19.3.1)
@@ -7914,14 +7917,14 @@ snapshots:
       '@chakra-ui/react-use-merge-refs': 2.1.0(react@19.3.1)
       '@chakra-ui/shared-utils': 2.0.5
       '@chakra-ui/system': 2.6.2(@emotion/react@11.14.0(@types/react@18.3.31)(react@19.3.1))(@emotion/styled@11.14.1(@emotion/react@11.14.0(@types/react@18.3.31)(react@19.3.1))(@types/react@18.3.31)(react@19.3.1))(react@19.3.1)
-      framer-motion: 13.4.6(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
+      framer-motion: 15.0.3(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
       react: 19.3.1
       react-dom: 19.3.1(react@19.3.1)
 
-  '@chakra-ui/transition@2.1.0(framer-motion@13.4.6(react-dom@19.3.1(react@19.3.1))(react@19.3.1))(react@19.3.1)':
+  '@chakra-ui/transition@2.1.0(framer-motion@15.0.3(react-dom@19.3.1(react@19.3.1))(react@19.3.1))(react@19.3.1)':
     dependencies:
       '@chakra-ui/shared-utils': 2.0.5
-      framer-motion: 13.4.6(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
+      framer-motion: 15.0.3(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
       react: 19.3.1
 
   '@chakra-ui/utils@2.0.15':
@@ -11080,11 +11083,10 @@ snapshots:
     dependencies:
       is-callable: 1.2.7
 
-  framer-motion@13.4.6(react-dom@19.3.1(react@19.3.1))(react@19.3.1):
+  framer-motion@15.0.3(react-dom@19.3.1(react@19.3.1))(react@19.3.1):
     dependencies:
-      motion-dom: 13.4.5
-      motion-utils: 13.3.0
-      tslib: 2.9.1
+      motion-dom: 15.0.3
+      motion-utils: 15.0.0
     optionalDependencies:
       react: 19.3.1
       react-dom: 19.3.1(react@19.3.1)
@@ -12409,11 +12411,11 @@ snapshots:
 
   minimist@1.2.8: {}
 
-  motion-dom@13.4.5:
+  motion-dom@15.0.3:
     dependencies:
-      motion-utils: 13.3.0
+      motion-utils: 15.0.0
 
-  motion-utils@13.3.0: {}
+  motion-utils@15.0.0: {}
 
   ms@2.1.2: {}
 

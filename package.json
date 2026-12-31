@@ -58,7 +58,7 @@
     "ecpair": "2.1.0",
     "fastestsmallesttextencoderdecoder": "1.0.22",
     "fastify": "5.12.10",
-    "framer-motion": "13.4.6",
+    "framer-motion": "15.0.3",
     "lottie-react": "2.4.1",
     "lucide-react": "1.94.0",
     "nanoid": "5.1.16",
